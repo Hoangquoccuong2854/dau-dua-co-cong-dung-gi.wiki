@@ -4,7 +4,7 @@ _**Ngoài dùng để làm cho đẹp, săn sóc thân thể, dầu dừa còn c
 
 Các thành phần trong dầu dừa giúp da mềm mịn, chống khô da, nứt nẻ da, cải thiện các vùng da bị hư tổn, thô ráp; giảm lão hóa da, sản xuất dưỡng chất giúp các tế bào da hồi phục nhanh chóng . Dầu dừa cũng thường được tiêu dùng tại những spa sử dụng để massage, làm cho nâng cao sự lưu thông trên bề mặt da, giúp thân thể thư dãn, đánh tan mệt mỏi.
 
-Dầu dừa còn với thể trị những bệnh vảy nến, chàm, viêm da, nứt gót chân: mỗi ngày trước khi đi ngủ bôi 1 lớp dầu dừa lên vùng da bị tổn thương, để qua đêm, sáng hôm sau dậy bạn sẽ thấy phần da chậm tiến độ trở lên mềm mịn hơn phần lớn . Dùng đều đặn da sẽ bình phục mau chóng.
+[Dầu dừa](http://vi.aicoor.com/dau-dua-co-cong-dung-gi-tac-dung-cua-dau-dua.html) còn với thể trị những bệnh vảy nến, chàm, viêm da, nứt gót chân: mỗi ngày trước khi đi ngủ bôi 1 lớp dầu dừa lên vùng da bị tổn thương, để qua đêm, sáng hôm sau dậy bạn sẽ thấy phần da chậm tiến độ trở lên mềm mịn hơn phần lớn . Dùng đều đặn da sẽ bình phục mau chóng.
 
 Để dưỡng da mặt, buổi tối trước lúc ngủ chị em rửa mặt sạch, lấy khăn giấy dậm khô rồi bôi dầu dừa lên mặt, với thể massage nhẹ nhõm trong vòng 20 phút rồi rửa sạch mặt có nước sạch hoặc sử dụng sữa rửa mặt thường nhật.
 
